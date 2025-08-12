@@ -1,0 +1,213 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('https://i.pinimg.com/736x/b9/f6/b4/b9f6b4422e46238114cba0d8a4472052.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: white;
+    text-shadow: 2px 2px 3px rgba(0,0,0,0.2);
+    font-size: 3.5em;
+    font-weight: bold;
+}
+
+#btn-ordenar {
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #c2185b;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: background-color 0.3s;
+}
+
+#btn-ordenar:hover {
+    background-color: #a0144c;
+}
+
+.mural-cortica {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+#lista-recados {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.post-it-card {
+    background-color: #f8bbd0;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    position: relative;
+    transform: rotate(calc(var(--angle) * 1deg));
+    word-wrap: break-word;
+    font-family: 'Caveat', cursive;
+    color: #333;
+}
+
+.post-it-card::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    background-color: #d81b60;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    transform: translateX(-50%) rotate(45deg);
+}
+
+.post-it-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.8em;
+    color: #ad1457;
+    border-bottom: 1px dashed #e18aaa;
+    padding-bottom: 5px;
+}
+
+.post-it-card p {
+    margin: 0 0 15px 0;
+    font-size: 1.5em;
+    line-height: 1.2;
+    color: #555;
+}
+
+.post-it-card small {
+    display: block;
+    color: #777;
+    font-style: italic;
+    font-size: 1em;
+}
+
+/* Estilos do botão flutuante */
+#btn-adicionar {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #e91e63;
+    color: white;
+    font-size: 40px;
+    line-height: 50px;
+    text-align: center;
+    border: none;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+#btn-adicionar:hover {
+    transform: scale(1.1);
+    background-color: #c2185b;
+}
+
+/* Estilos do pop-up e formulário */
+#form-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#form-popup.hidden {
+    display: none;
+}
+
+#form-recado {
+    background-color: rgba(255, 255, 255, 0.4); /* Fundo transparente */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    width: 90%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    backdrop-filter: blur(5px);
+}
+
+#form-recado h2 {
+    color: #e91e63; /* Cor do título */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    margin-top: 0;
+}
+
+#form-recado input[type="text"],
+#form-recado textarea {
+    border: 1px solid #ccc;
+    background-color: rgba(255, 255, 255, 0.6); /* Fundo semi-transparente para os campos */
+    color: #333; /* Cor do texto */
+    resize: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+#form-recado input::placeholder,
+#form-recado textarea::placeholder {
+    color: #666; /* Cor do placeholder */
+}
+
+#form-recado button {
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+#form-recado button[type="submit"] {
+    background-color: #e91e63;
+    color: white;
+}
+
+#form-recado button[type="submit"]:hover {
+    background-color: #c2185b;
+}
+
+#btn-fechar {
+    background-color: #f4f4f4;
+    color: #555;
+}
+
+#btn-fechar:hover {
+    background-color: #e0e0e0;
+}
