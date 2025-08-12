@@ -107,7 +107,6 @@ h1 {
     font-size: 1em;
 }
 
-/* Estilos do botão flutuante */
 #btn-adicionar {
     position: fixed;
     bottom: 30px;
@@ -131,7 +130,6 @@ h1 {
     background-color: #c2185b;
 }
 
-/* Estilos do pop-up e formulário */
 #form-popup {
     position: fixed;
     top: 0;
@@ -150,7 +148,7 @@ h1 {
 }
 
 #form-recado {
-    background-color: rgba(255, 255, 255, 0.4); /* Fundo transparente */
+    background-color: rgba(255, 255, 255, 0.4);
     padding: 30px;
     border-radius: 10px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
@@ -163,7 +161,7 @@ h1 {
 }
 
 #form-recado h2 {
-    color: #e91e63; /* Cor do título */
+    color: #e91e63; 
     text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
     margin-top: 0;
 }
@@ -171,8 +169,8 @@ h1 {
 #form-recado input[type="text"],
 #form-recado textarea {
     border: 1px solid #ccc;
-    background-color: rgba(255, 255, 255, 0.6); /* Fundo semi-transparente para os campos */
-    color: #333; /* Cor do texto */
+    background-color: rgba(255, 255, 255, 0.6); 
+    color: #333; 
     resize: none;
     padding: 12px;
     font-size: 16px;
@@ -182,7 +180,7 @@ h1 {
 
 #form-recado input::placeholder,
 #form-recado textarea::placeholder {
-    color: #666; /* Cor do placeholder */
+    color: #666; 
 }
 
 #form-recado button {
